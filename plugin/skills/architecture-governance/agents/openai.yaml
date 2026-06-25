@@ -1,0 +1,6 @@
+interface:
+  display_name: "架构治理"
+  short_description: "统筹代码库理解、架构审查、冗余检查与安全重构"
+  default_prompt: "使用 $architecture-governance 对当前仓库进行架构治理；先只读建立证据，再按用户授权决定是否修改。"
+policy:
+  allow_implicit_invocation: true

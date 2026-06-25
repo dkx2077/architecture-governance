@@ -1,0 +1,6 @@
+interface:
+  display_name: "代码库分析"
+  short_description: "只读映射入口、模块、依赖、流程、契约和验证命令"
+  default_prompt: "显式使用 $codebase-analysis 对指定仓库或流程做只读分析，所有结论提供文件路径。"
+policy:
+  allow_implicit_invocation: false

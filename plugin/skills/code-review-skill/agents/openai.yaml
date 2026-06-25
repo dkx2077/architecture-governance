@@ -1,0 +1,7 @@
+interface:
+  display_name: "代码与冗余审查"
+  short_description: "审查正确性、回归、重复功能和已有工具复用"
+  default_prompt: "使用 $code-review-skill 审查当前变更，重点检查可触发缺陷、已有能力复用和重复实现。"
+
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,7 @@
+interface:
+  display_name: "代码简化"
+  short_description: "在行为基线后执行小范围、行为保持式重构"
+  default_prompt: "使用 $code-simplifier 简化指定代码；先确认行为基线和范围，再做最小修改并运行验证。"
+
+policy:
+  allow_implicit_invocation: false

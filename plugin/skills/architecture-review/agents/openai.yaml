@@ -1,0 +1,7 @@
+interface:
+  display_name: "架构审查"
+  short_description: "只读审查边界、依赖、契约、质量属性和 ADR 必要性"
+  default_prompt: "使用 $architecture-review 对指定范围做只读架构审查，所有确认结论给出文件路径和证据。"
+
+policy:
+  allow_implicit_invocation: false

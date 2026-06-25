@@ -1,0 +1,30 @@
+{
+  "name": "codex-architecture-governance",
+  "version": "1.0.0",
+  "description": "面向 Codex 的通用架构治理编排套件：代码库理解、架构审查、冗余审查与安全简化。",
+  "license": "Apache-2.0",
+  "keywords": [
+    "architecture",
+    "governance",
+    "code-review",
+    "refactoring",
+    "adr"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "架构治理套件",
+    "shortDescription": "统筹代码库分析、架构审查、冗余检查和安全简化",
+    "longDescription": "以证据为基础，按需编排四个专项 skill；默认先只读分析，只有用户明确要求时才修改代码。",
+    "developerName": "Local Architecture Governance",
+    "category": "Productivity",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "使用 $architecture-governance 对当前仓库做一次只读架构体检，并给出带文件路径的分级结论。",
+      "使用 $architecture-governance 在实现新功能前检查已有能力、架构边界和 ADR 必要性。",
+      "使用 $architecture-governance 审查当前改动中的重复功能，并制定最小安全重构方案。"
+    ]
+  }
+}

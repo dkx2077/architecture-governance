@@ -1,0 +1,6 @@
+Codex Architecture Governance Suite
+Copyright 2026
+
+This project is an original Codex-native implementation informed by several
+open-source skill projects. It does not require those projects at runtime.
+See THIRD_PARTY_NOTICES.md for source snapshots, licenses, and adaptation notes.
